@@ -9,7 +9,8 @@ This analysis is based on the assignment [Final Project Task 2](https://meds-eds
 | Path | Contents |
 |------|----------|
 |`README.md` | README for this repository| 
-|`la28-olympic-hear.ipynb` | Analysis document of heat differences near LA28 Olympic facilities |
+|`la28-olympic-heat.ipynb` | Analysis document of heat differences near LA28 Olympic facilities |
+|`la28-olympic-heat.ipynb` | Exportable analysis document|
 |`.gitignore` | Untracked files |
 |`LICENSE` | MIT Use License for contents of this repository|
 
