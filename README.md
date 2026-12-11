@@ -1,5 +1,8 @@
 # LA28 Olympics Urban Heat
 
+![Images of the Los Angeles Memorial Coliseum and an Olympic-sized swimming venue overlaid with the LA28 logo](https://img.olympics.com/images/image/private/t_s_16_9_g_auto/t_s_w960/f_auto/primary/uvfius7wakehzvcqcvxq)
+*LA28 Opening and Closing Ceremony Venues from [Olympics.com](https://www.olympics.com/ioc/news/la28-confirms-opening-and-closing-ceremony-venues-for-olympic-and-paralympic-games)*
+
 Los Angeles will host the 2028 Summer Olympic and Paralympic Games (LA28) during peak summer heat, requiring the county and LA28 planners to consider heat mitigation for the safety of athletes, workers, and spectators. This repository houses an analysis that seeks to identify differences in urban heat near LA28 facilities relative to the general LA urban area. It will identify by how much heat around select Olympic facilities differs from the general urban area, and map their locations to provide initial recommendations for heat mitigation priorities.  
 
 This analysis is based on the assignment [Final Project Task 2](https://meds-eds-220.github.io/MEDS-eds-220-course/assignments/final-project.html#ref-wikipedia_la28_venues_2026): Urban heat around LA28 Olympic facilities for EDS-220 Working with Environmental Datasets for UCSB's Bren School of Environmental Science and Management, taught by [Carmen Galaz García](https://bren.ucsb.edu/people/carmen-galaz-garcia).
@@ -26,12 +29,13 @@ This analysis is based on the assignment [Final Project Task 2](https://meds-eds
 - U.S. Census Bureau, “TIGER/Line Shapefiles: 2020 Census Urban Areas (2026).” U.S. Census Bureau, 2026. Available: https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.2026.html. 
 - LA28, “Venues,” LA28. 2026. Available: https://la28.org/en/games-plan/venues.html. [Accessed: Nov. 24, 2026]
 - Wikipedia contributors, “Venues of the 2028 Summer Olympics and Paralympics,” Wikipedia. 2026. Available: https://en.wikipedia.org/wiki/Venues_of_the_2028_Summer_Olympics_and_Paralympics. [Accessed: Nov. 24, 2026]
+- International Olympic Committee, "LA28 confirms Opening and Closing Ceremonty venues for Olympic and Paralympic Games" International Olympic Committee. 2025. Available: https://www.olympics.com/ioc/news/la28-confirms-opening-and-closing-ceremony-venues-for-olympic-and-paralympic-games
 
 ## Authors
 
 The assignment and LA28 Olympic Facilities dataset were developed by [Carmen Galaz García](https://github.com/carmengg).
 
-The included code and markdown documents were created by Olivia Knapp
+The included code and markdown documents were created by Olivia Knapp.
 
 
 ## License
